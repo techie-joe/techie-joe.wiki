@@ -1,1 +1,1 @@
-Visit: [techie-joe.github.io](/techie-joe.github.io) | [Wiki](https://github.com/techie-joe/techie-joe/wiki) | [Discussions](https://github.com/techie-joe/techie-joe/discussions)
+Visit: [techie-joe.github.io](//techie-joe.github.io) | [Wiki](//github.com/techie-joe/techie-joe/wiki) | [Discussions](//github.com/techie-joe/techie-joe/discussions)
