@@ -9,7 +9,7 @@ If you're looking for a technological know how,
 Check out my [gists](//gist.github.com/techie-joe) and my [library](//github.com/techie-joe/library) where I put all my code and snippets for future references.
 
 ---
-Looking for something else? ..
+Continue reading ..
 
 ### 👀 I found these Interesting!
 
