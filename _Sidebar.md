@@ -6,5 +6,4 @@
 
 > ---
   
-Techie Joe  
-Sepang, Malaysia  
+Techie Joe - Sepang, Malaysia  
