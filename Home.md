@@ -1,15 +1,13 @@
 Welcome to Techie Joe's Wiki Site!
 ---
-Wiki is a collaborative platform to create, edit, and manage articles. Like a book.  
-But written by many. Me and my fellow friends.  
+Wiki is a collaborative platform to create, edit, and manage articles.  It is a collection of articles written by many, like an open magazine or an open diary.
 
-Techie Joe's wiki consists of code and articles related to web development and designs.
+Techie Joe's Wiki mainly consists articles about web development, coding and the journey in world of web development and designs.
 
-If you're looking for a technological know how,  
+If you're interested in a technological know how,  
 Check out my [gists](//gist.github.com/techie-joe) and my [library](//github.com/techie-joe/library) where I put all my code and snippets for future references.
 
 ---
-Continue reading ..
 
 ### 👀 I found these Interesting!
 
