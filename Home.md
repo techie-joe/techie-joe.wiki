@@ -1,4 +1,4 @@
-Welcome to Techie Joe's wiki!
+Welcome to Techie Joe's Wiki Site!
 ---
 Wiki is a collaborative platform to create, edit, and manage articles. Like a book.  
 But written by many. Me and my fellow friends.  
