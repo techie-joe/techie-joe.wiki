@@ -1,4 +1,4 @@
-# Welcome to Techie Joe's Wiki Site!
+# Welcome to Techie Joe's Wiki Page!
 
 Wiki is a collaborative platform to create, edit, and manage articles.  It is a collection of articles written by many, like an open magazine or an open diary.  Techie Joe's Wiki mainly consists articles about web development, coding and the journey in world of web development and designs.
 
