@@ -4,7 +4,7 @@
 
 ### 🌟 Check this out!
 
-- Take a look at [My Gists](//gist.github.com/techie-joe) and [My Library](//github.com/techie-joe/library) for code and snippets.
+- Take a look at **Techie Joe's** [Gists](//gist.github.com/techie-joe) and [Library](//github.com/techie-joe/library) for codes and snippets.
 
 &nbsp;  
 
