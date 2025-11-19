@@ -1,8 +1,14 @@
-[My Website][website] - [My Github Profile][profile] - [My Wiki][wiki] - [Discussions][discussions] - [Sponsor Me][sponsor]
+**Techie Joe's**
+&bull; [Website][website]
+&bull; [Profile][profile]{: target="_github" }
+&bull; [Wiki][wiki]{: target="_github" }
+&bull; [Gists][gist]{: target="_github" }
+&bull; [Discussions][discuss]{: target="_github" }
+&bull; [Sponsorship][sponsor]{: target="_github" }
 
-[website]: //techie-joe.github.io "Techie Joe's Website"
-[profile]: //github.com/techie-joe "Techie Joe's GitHub Profile"
-[wiki]:    //github.com/techie-joe/techie-joe/wiki "Techie Joe's Wiki"
-[discussions]: //github.com/techie-joe/techie-joe/discussions "Techie Joe's Discussions"
-[gists]:   //gist.github.com/techie-joe "Techie Joe's Gists"
-[sponsor]: //github.com/sponsors/techie-joe "☕️ Buy me a coffee .."
+[website]: https://techie-joe.github.io "Techie Joe's Website"
+[profile]: https://github.com/techie-joe "Techie Joe's GitHub Profile"
+[wiki]:    https://github.com/techie-joe/techie-joe/wiki "Techie Joe's Wiki"
+[discuss]: https://github.com/techie-joe/techie-joe/discussions "💬 Techie Joe's Discussions"
+[sponsor]: https://github.com/sponsors/techie-joe "☕️ Buy me coffee .."
+[gist]:    https://gist.github.com/techie-joe "Techie Joe's Gists"
