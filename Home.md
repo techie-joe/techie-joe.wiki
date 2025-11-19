@@ -1,5 +1,6 @@
 **Welcome to Techie Joe's Wiki** — This is a wiki on web development, coding and everything related to it. It is a collaborative platform where you can participate: create, edit, and manage articles along with others.
----
+
+&nbsp;  
 
 ### 🌟 Check this out!
 
