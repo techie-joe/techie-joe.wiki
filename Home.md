@@ -1,4 +1,4 @@
-**Welcome to Techie Joe's Wiki**
+# Welcome to Techie Joe's Wiki
 
 &nbsp;  
 
