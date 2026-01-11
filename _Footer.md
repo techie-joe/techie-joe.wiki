@@ -2,7 +2,6 @@
 &bull; [Website][website]
 &bull; [Profile][profile]
 &bull; [Wiki][wiki]
-&bull; [Gists][gist]
 &bull; [Discussions][discuss]
 &bull; [Sponsorship][sponsor]
 
