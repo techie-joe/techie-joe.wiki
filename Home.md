@@ -2,7 +2,7 @@
 
 ## ✨ Welcome
 
-I build scalable apps, clean systems, and AI-driven workflows. This wiki contains shortcut to my favorite libraries, frameworks, and experiments. Take what you need, and let's build something great.
+I build scalable apps, clean systems, and AI-driven workflows. This wiki contains shortcuts to my favorite libraries, frameworks, and experiments. Take what you need, and let's build something great.
 
 ## 🌟 Check this out!
 
