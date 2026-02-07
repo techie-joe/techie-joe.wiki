@@ -4,7 +4,7 @@
 
 This wiki is **My Digital Notebook** — a curated collection of practical dev resources, short articles, links to tools, frameworks, and clean-code principles I've built to make development faster and smarter. Whether you're here for my tools or just exploring, I'm glad to have you here.
 
-### 🧠 Why This Wiki?
+## 🧠 Why This Wiki?
 
 After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live. Find out what’s useful to you, and let's build something great together.
 
