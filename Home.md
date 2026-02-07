@@ -1,6 +1,6 @@
 # Techie Joe's Wiki
 
-### 👋 Welcome, Builders
+## 👋 Welcome, Builders
 
 This wiki is **My Digital Notebook** — a curated collection of practical dev resources, short articles, links to tools, frameworks, and clean-code principles I've built to make development faster and smarter. Whether you're here for my tools or just exploring, I'm glad to have you here.
 
@@ -12,7 +12,7 @@ After two decades of engineering, I stopped reinventing solutions and started sy
 - **Engineering Patterns** — Practical architecture and code principles.
 - **Workflow Accelerators** — Utilities and AI-assisted processes that remove friction.
 
-### 🌟 Check this out!
+## 🌟 Check this out!
 
 - Visit [Techie Joe's Code Library](//github.com/techie-joe/library) for code snippets and lots of examples. 🛠️
   - [GitHub Pages](//docs.github.com/en/pages) - Guide to create a website directly from a repository on GitHub.
