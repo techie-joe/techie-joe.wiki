@@ -2,11 +2,11 @@
 
 ## 👋 Welcome, Builders
 
-This wiki is **My Digital Notebook** — a curated collection of practical dev resources, short articles, links to tools, frameworks, and code principles I've built to make development faster and smarter. Whether you're here for my tools or just exploring, I'm glad to have you here.
+This wiki is **My Digital Notebook** — a curated collection of practical development resources, articles, tools, frameworks, and code principles I've used to build faster and smarter. Whether you're here for my tools or just exploring, I'm glad to welcome you here.
 
 ## 🧠 Why this wiki?
 
-After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live. Find out what’s useful to you, and let's build something great together.
+After two decades of engineering, I stopped reinventing solutions and started systematizing them. This is where those solutions live. Find out what suits you, and let's build something great together.
 
 - **Maintained Libraries** — Tools and frameworks I actively use.
 - **Engineering Patterns** — Practical architecture and code principles.
