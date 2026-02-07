@@ -6,13 +6,11 @@ This wiki is **My Digital Notebook** — a curated collection of practical dev r
 
 **🧠 Why This Wiki?**
 
-After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live.
+After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live. Find out what’s useful to you, and let's build something great together.
 
 - **Maintained Libraries** — Tools and frameworks I actively use.
 - **Engineering Patterns** — Practical architecture and code principles.
 - **Workflow Accelerators** — Utilities and AI-assisted processes that remove friction.
-
-Everything here has been tested in real projects. Find out what’s useful to you, and let's build something great together.
 
 ## 🌟 Check this out!
 
