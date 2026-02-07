@@ -6,7 +6,7 @@ This wiki is **My Digital Notebook** — a curated collection of practical dev r
 
 **🧠 Why This Wiki?**
 
-After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live:
+After two decades of engineering, I stopped reinventing solutions and started systematizing them. This space is where those solutions live.
 
 - **Maintained Libraries** — Tools and frameworks I actively use.
 - **Engineering Patterns** — Practical architecture and code principles.
