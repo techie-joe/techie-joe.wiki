@@ -2,7 +2,7 @@
 
 ## 👋 Welcome, Builders
 
-This wiki is **My Digital Notebook** — a curated collection of practical development resources, articles, tools, frameworks, and code principles I've used to build faster and smarter. Whether you're here for my tools or just exploring, I'm glad to welcome you here.
+This wiki is **My Digital Notebook** — a curated collection of practical development resources, articles, tools, frameworks, and code principles I use to build faster and smarter. Whether you're here for my tools or just exploring, I'm glad to welcome you here.
 
 ## 🧠 Why this wiki?
 
