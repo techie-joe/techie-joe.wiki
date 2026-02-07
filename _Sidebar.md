@@ -7,6 +7,6 @@
 
 Lead Developer at [@Tidloo-Digital](https://github.com/Tidloo-Digital) — Specialized in building scalable, high-performance software.
 
-> _Selangor, Malaysia_  
+> _Putrajaya, Malaysia_  
 
 &nbsp;
