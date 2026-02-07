@@ -16,6 +16,6 @@ After two decades of engineering, I stopped reinventing solutions and started sy
 
 - Visit [Techie Joe's Code Library](//github.com/techie-joe/library) for code snippets and lots of examples. 🛠️
   - [GitHub Pages](//docs.github.com/en/pages) - Guide to create a website directly from a repository on GitHub.
-- [roadmap.sh](//roadmap.sh) - Create roadmaps, guides and other educational content for developers. Picking up paths from guided learnings.
+- [roadmap.sh](//roadmap.sh) - Create roadmaps, guides and other educational content for developers. Pick up paths from guided learnings.
 
 &nbsp;  
